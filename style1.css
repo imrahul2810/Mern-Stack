@@ -1,0 +1,55 @@
+.main{
+    position: relative;
+    
+}
+    .card1{
+
+    background-color: aquamarine;
+    height: 200px;
+    left: 750px;
+    top: 100px;
+    width: 200px;
+    position: absolute;
+    z-index: 1;
+
+
+    }
+
+     .card2{
+
+    background-color: green;
+    height: 200px;
+    left: 700px;
+    top: 200px;
+    width: 200px;
+    position: absolute;
+    z-index: 2;
+    
+
+    }
+
+     .card3{
+
+    background-color: yellow;
+    height: 200px;
+    left: 650px;
+    top: 300px;
+    width: 200px;
+    position: absolute;
+    z-index: 3;
+    
+
+    }
+
+     .card4{
+
+    background-color: red;
+    height: 200px;
+    left: 600px;
+    top: 400px;
+    width: 200px;
+    position: absolute;
+    z-index: 4;
+    
+
+    }
